@@ -1,0 +1,47 @@
+.app-container {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  padding-bottom: 50px;
+}
+.dark-overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.7); z-index: 1;
+}
+.main-header {
+  position: relative; z-index: 10;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 40px; background: rgba(0,0,0,0.85);
+  border-bottom: 2px solid #f59e0b; margin-bottom: 30px;
+}
+.cs-logo { display: flex; align-items: center; gap: 15px; }
+.cs-logo img { height: 50px; filter: drop-shadow(0 0 10px #f59e0b); }
+.logo-text h1 { margin: 0; font-size: 24px; color: white; letter-spacing: 2px; }
+.logo-text span { font-size: 10px; color: #f59e0b; text-transform: uppercase; }
+.bg-controls { margin-top: 10px; display: flex; gap: 5px; }
+.bg-controls button {
+  background: rgba(255,255,255,0.1); border: 1px solid #444; color: #ccc;
+  font-size: 10px; padding: 4px 8px; cursor: pointer;
+}
+.bg-controls button:hover { background: #f59e0b; color: black; }
+.stats-badge { background: #222; padding: 8px 15px; border-radius: 20px; color: #f59e0b; font-weight: bold; border: 1px solid #f59e0b; }
+.add-btn-main { background: #f59e0b; color: black; border: none; padding: 12px 24px; font-weight: bold; cursor: pointer; border-radius: 4px; }
+.header-right { display: flex; align-items: center; gap: 20px; }
+
+/* Modal */
+.modal-overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.9); z-index: 1000;
+  display: flex; justify-content: center; align-items: center;
+  backdrop-filter: blur(10px);
+}
+.modal-content {
+  background: #111; padding: 40px; border: 2px solid #f59e0b;
+  position: relative; width: 500px; border-radius: 8px;
+}
+.close-modal {
+  position: absolute; top: 10px; right: 10px;
+  background: none; border: none; color: white; font-size: 30px; cursor: pointer;
+}

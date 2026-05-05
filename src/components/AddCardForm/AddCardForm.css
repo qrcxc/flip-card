@@ -1,0 +1,22 @@
+.input-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 5px;
+}
+
+.input-group label {
+  color: #f59e0b;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.file-input {
+  background: #333 !important;
+  cursor: pointer;
+  padding: 8px !important;
+}
+
+.file-input:hover {
+  background: #444 !important;
+}
